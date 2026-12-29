@@ -4,8 +4,8 @@
 OBSAH BALÍKU
   index.html            hlavní stránka (CSS + JS uvnitř, ať se nic nerozbije při uploadu)
   404.html              chybová stránka
-  headpage-web.mp4      hero video (optimalizované, 5,3 MB)
-  hero-poster.jpg       poster videa (načte se první)
+  headpage-modra.mp4    hero video s modrými jiskrami (web ho teď nepoužívá, úvod má dvě fotky)
+  hero-poster-modra.jpg snímek k videu (nepoužívá se)
   og-image.jpg          náhledový obrázek pro sdílení (1200×630)
   favicon.svg           favicon
   icon-192/512.png, apple-touch-icon.png   ikony (PWA / iOS)
